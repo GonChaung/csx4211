@@ -1,0 +1,43 @@
+{
+  "review_id": {
+    "N": "9150"
+  },
+  "order_id": {
+    "N": "136042"
+  },
+  "restaurant": {
+    "S": "Baan Gai Yang"
+  },
+  "created_at": {
+    "S": "2026-11-05T13:17:30Z"
+  },
+  "stars": {
+    "N": "4"
+  },
+  "text": {
+    "S": "Second try: hot and on time!"
+  },
+  "customer": {
+    "M": {
+      "id": {
+        "N": "2974"
+      },
+      "district": {
+        "S": "Bangkok Noi"
+      }
+    }
+  },
+  "dishes": {
+    "L": [
+      {
+        "S": "Larb Moo"
+      },
+      {
+        "S": "Nam Tok Moo"
+      },
+      {
+        "S": "Kor Moo Yang"
+      }
+    ]
+  }
+}
